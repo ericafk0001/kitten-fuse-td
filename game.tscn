@@ -1,3 +1,11 @@
-[gd_scene format=3 uid="uid://bxacqseh38ast"]
+[gd_scene load_steps=2 format=3 uid="uid://dyg5r1yxsqwaa"]
 
-[node name="game" type="Node2D"]
+[ext_resource type="PackedScene" uid="uid://bxacqseh38ast" path="res://player.tscn" id="1_80nbo"]
+
+[node name="game" type="Node"]
+
+[node name="Player" parent="." instance=ExtResource("1_80nbo")]
+position = Vector2(575, 328)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(576, 324)
