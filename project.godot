@@ -11,9 +11,15 @@ config_version=5
 [application]
 
 config/name="KittenFuse TD"
-run/main_scene="uid://bxacqseh38ast"
+run/main_scene="uid://dyg5r1yxsqwaa"
 config/features=PackedStringArray("4.5", "Mobile")
 config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/vsync/vsync_mode=0
 
 [input]
 
